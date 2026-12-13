@@ -1,2 +1,5 @@
-# c-intermediate
-I completed my Cpp at a bignning level with a good understanding and completed deeply to all the oops concept and now i am shariomng my experience on the git hub
+# C++ Learning Journey
+
+This repository documents my progress learning C++. I started with the fundamentals and have developed a deeper understanding of object-oriented programming (OOP).
+
+I use this project to share my learning and C++ experience on GitHub.
